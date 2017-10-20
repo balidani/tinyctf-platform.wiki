@@ -20,7 +20,7 @@ Fix SQLAlchemy error:
 ```
 $ sed -i -e s/ctf.db/ctf.db?check_same_thread=False/g config.json
 ```
-Or adding `?check_same_thread=False` after **ctf.db** in config.json.
+Or adding `?check_same_thread=False` after **ctf.db** in *config.json*.
 ``` Add rule for firewalld (8888 - default port in config.json)
 $ firewall-cmd --add-port=8888/tcp --permanent
 $ systemctl restart firewalld
@@ -29,9 +29,13 @@ Or stop firewall daemon:
 ```
 systemctl stop firewalld
 ```
-Import the tasks:
+Import the tasks (Must do after every task-change):
 ```
 $ python2 task_import.py
+```
+If you want to clear all old tasks, then import the tasks from *tasks.json*, run:
+```
+python task_import.py purge
 ```
 Start the server:
 ```
