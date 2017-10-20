@@ -1,7 +1,7 @@
 # Installation on Fedora Server 26
 Upgrade system:
 ```
-$ sudo upgrade -y
+$ sudo yum upgrade -y
 ```
 Install some prerequisites:
 ```
