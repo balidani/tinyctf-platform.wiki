@@ -1,4 +1,4 @@
-# Installation on Fedora Server
+# Installation on Fedora Server 26
 Upgrade system:
 ```
 $ sudo upgrade -y
